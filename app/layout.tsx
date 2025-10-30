@@ -10,7 +10,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "BattleZone - El Shooter del Futuro",
   description: "Entra a la batalla. Conquista la zona. El nuevo shooter multiplataforma que redefine la acción.",
-  generator: "v0.app",
+  generator: "Benichi",
 }
 
 export default function RootLayout({
